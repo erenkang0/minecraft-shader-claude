@@ -130,17 +130,17 @@ Her tema; renk derecelendirme + atmosfer tonu + bloom + stil efektlerinin hazır
 ## 5. Uygulama aşamaları
 
 - [x] **Faz 0** — Scaffolding: README, LICENSE, .gitignore, PLAN
-- [ ] **Faz 1** — `shaders.properties` + `settings.glsl` (yapılandırma çekirdeği)
-- [ ] **Faz 2** — Ortak kütüphaneler (encoding, space, noise, color, brdf)
-- [ ] **Faz 3** — Atmosfer (gökyüzü saçılımı, sis, yıldız, bulut)
-- [ ] **Faz 4** — Gölge geçişi (`shadow`) + gölge kütüphanesi (PCF, renkli)
-- [ ] **Faz 5** — G-buffer programları (terrain/entity/hand/textured/...)
-- [ ] **Faz 6** — `deferred` (PBR aydınlatma + gökyüzü birleştirme + SSAO)
-- [ ] **Faz 7** — Su/saydam (`gbuffers_water`): dalga, kırılma, caustics
-- [ ] **Faz 8** — `composite` zinciri: volumetrik ışık, SSR, bloom, TAA, DOF
-- [ ] **Faz 9** — `final`: pozlama, tonemap, renk derecelendirme, vinyet, keskinleştirme
-- [ ] **Faz 10** — Dil dosyaları (TR/EN) + kurulum dokümanı + paket ikonu
-- [ ] **Faz 11** — Doğrulama: derleme/uniform tutarlılık geçişi, kurulum testi notları
+- [x] **Faz 1** — `shaders.properties` + `settings.glsl` (yapılandırma çekirdeği)
+- [x] **Faz 2** — Ortak kütüphaneler (encoding, space, noise, color, brdf)
+- [x] **Faz 3** — Atmosfer (gökyüzü saçılımı, sis, yıldız, bulut)
+- [x] **Faz 4** — Gölge geçişi (`shadow`) + gölge kütüphanesi (PCF, renkli)
+- [x] **Faz 5** — G-buffer programları (terrain/entity/hand/textured/...)
+- [x] **Faz 6** — `deferred` (PBR aydınlatma + gökyüzü birleştirme + SSAO)
+- [x] **Faz 7** — Su/saydam (`gbuffers_water`): dalga, kırılma, caustics
+- [x] **Faz 8** — `composite` zinciri: volumetrik ışık, SSR, bloom, TAA, DOF
+- [x] **Faz 9** — `final`: pozlama, tonemap, renk derecelendirme, vinyet, keskinleştirme
+- [x] **Faz 10** — Dil dosyaları (TR/EN) + kurulum dokümanı (`docs/INSTALL.md`)
+- [x] **Faz 11** — Doğrulama: derleme/uniform tutarlılık geçişi, kurulum testi notları
 
 ---
 
