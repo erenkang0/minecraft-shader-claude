@@ -1,0 +1,149 @@
+# ============================================================================
+#  PRIZMA SHADERS — English UI
+# ============================================================================
+
+# Screens
+screen.SCR_THEME=Theme & Style
+screen.SCR_LIGHTING=Lighting
+screen.SCR_SHADOWS=Shadows
+screen.SCR_ATMOSPHERE=Atmosphere & Sky
+screen.SCR_WATER=Water & Reflections
+screen.SCR_POST=Post-Processing
+screen.SCR_COLOR=Color Grading
+screen.SCR_ADVANCED=Advanced
+
+# Theme
+option.THEME=Theme
+option.THEME.comment=Overall mood of the game: color + atmosphere + style effects.
+value.THEME.0=Balanced
+value.THEME.1=Vivid
+value.THEME.2=Cinematic
+value.THEME.3=Fantasy
+value.THEME.4=Horror
+value.THEME.5=Golden Hour
+value.THEME.6=Winter / Cold
+value.THEME.7=Vaporwave
+value.THEME.8=Anime / Toon
+value.THEME.9=Apocalyptic
+value.THEME.10=Dream / Pastel
+value.THEME.11=Night Nature
+option.THEME_STRENGTH=Theme Strength
+
+# Lighting
+option.DIRECTIONAL_LIGHTMAP=Directional Lightmap
+option.HELD_LIGHT=Held Light
+option.EMISSIVE_LIGHT=Emissive Blocks
+option.COLORED_GI=Colored GI (Bounce Light)
+option.COLORED_GI.comment=Cheap global illumination; bounces surface color. Expensive.
+option.SSAO=SSAO (Contact Shadows)
+option.SSAO_SAMPLES=SSAO Quality
+option.SSAO_STRENGTH=SSAO Strength
+option.AMBIENT_BRIGHTNESS=Ambient Brightness
+option.BLOCKLIGHT_TINT=Block Light Tint
+value.BLOCKLIGHT_TINT.0=Neutral
+value.BLOCKLIGHT_TINT.1=Warm
+value.BLOCKLIGHT_TINT.2=Cool
+option.MIN_LIGHT=Minimum Light
+
+# Shadows
+option.SHADOWS=Shadows
+option.SHADOW_FILTER=Soft Shadows (PCF)
+option.SHADOW_SAMPLES=Shadow Quality
+option.SHADOW_SOFTNESS=Shadow Softness
+option.COLORED_SHADOWS=Colored Shadows
+option.shadowMapResolution=Shadow Resolution
+option.shadowDistance=Shadow Distance
+suffix.shadowDistance= blocks
+option.sunPathRotation=Sun Path Angle
+
+# Atmosphere
+option.VOLUMETRIC_LIGHT=Volumetric Light
+option.VL_SAMPLES=Volumetric Quality
+option.VL_STRENGTH=Volumetric Strength
+option.FOG_QUALITY=Fog Quality
+value.FOG_QUALITY.0=Off
+value.FOG_QUALITY.1=Standard
+value.FOG_QUALITY.2=High (Height Fog)
+option.FOG_DENSITY=Fog Density
+option.BORDER_FOG=Border Fog
+option.VOLUMETRIC_CLOUDS=Volumetric Clouds
+option.CLOUD_COVERAGE=Cloud Coverage
+option.CLOUD_HEIGHT=Cloud Height
+suffix.CLOUD_HEIGHT= blocks
+option.STARS=Stars
+option.AURORA=Aurora
+
+# Water
+option.WATER_QUALITY=Water Quality
+value.WATER_QUALITY.0=Simple
+value.WATER_QUALITY.1=Waves
+value.WATER_QUALITY.2=Waves + Reflection
+value.WATER_QUALITY.3=Full (Caustics + Parallax)
+option.WATER_WAVES=Water Waves
+option.WATER_NORMAL_STRENGTH=Wave Strength
+option.WATER_FOG=Underwater Fog
+option.WATER_FOG_DENSITY=Water Fog Density
+option.WATER_CAUSTICS=Water Caustics
+option.WATER_PARALLAX=Water Parallax
+option.SSR=Screen-Space Reflections
+option.SSR_SAMPLES=Reflection Quality
+option.SKY_REFLECTION=Sky Reflection
+option.REFRACTION=Refraction
+option.RAIN_PUDDLES=Rain Puddles
+value.RAIN_PUDDLES.0=Off
+value.RAIN_PUDDLES.1=Subtle
+value.RAIN_PUDDLES.2=Full
+option.WETNESS=Wetness
+
+# Post
+option.BLOOM=Bloom
+option.BLOOM_STRENGTH=Bloom Strength
+option.TAA=TAA (Anti-Aliasing)
+option.SHARPEN=Sharpen
+option.SHARPEN_STRENGTH=Sharpen Strength
+option.DOF=Depth of Field
+option.DOF_STRENGTH=DOF Strength
+option.MOTION_BLUR=Motion Blur
+option.MOTION_BLUR_STRENGTH=Motion Blur Strength
+
+# Color
+option.TONEMAP=Tonemap
+value.TONEMAP.0=ACES (Cinematic)
+value.TONEMAP.1=Reinhard (Soft)
+value.TONEMAP.2=Uncharted 2
+value.TONEMAP.3=AgX (Modern)
+option.EXPOSURE=Exposure
+option.CONTRAST=Contrast
+option.SATURATION=Saturation
+option.VIBRANCE=Vibrance
+option.WHITE_BALANCE=White Balance
+suffix.WHITE_BALANCE=K
+option.TINT_R=Red Tint
+option.TINT_G=Green Tint
+option.TINT_B=Blue Tint
+option.VIGNETTE=Vignette
+
+# Theme effects
+option.TOON_SHADING_AUTO=Cel-Shading (Auto)
+option.TOON_SHADING_FORCE=Cel-Shading (All Themes)
+option.TOON_LEVELS=Cel-Shading Levels
+option.EDGE_OUTLINE_AUTO=Edge Outline (Auto)
+option.EDGE_OUTLINE_FORCE=Edge Outline (All Themes)
+option.EDGE_OUTLINE_THICKNESS=Outline Thickness
+option.LENS_FLARE=Lens Flare
+option.SUN_GLARE=Sun Glare
+option.CHROMATIC_ABERRATION=Chromatic Aberration
+option.CA_STRENGTH=Chromatic Strength
+option.FILM_GRAIN=Film Grain
+option.FILM_GRAIN_STRENGTH=Film Grain Strength
+option.RAINBOW=Rainbow
+option.LIGHTNING_FLASH=Lightning Flash
+option.PURKINJE=Night Blue Shift (Purkinje)
+option.HEAT_HAZE=Heat Haze
+option.FROST_OVERLAY=Frost Overlay
+
+# Advanced
+option.labPBR=labPBR Support
+option.RESOURCEPACK_NORMALS=Pack Normal Maps
+option.RESOURCEPACK_SPECULAR=Pack Specular Maps
+option.DITHERING=Dithering

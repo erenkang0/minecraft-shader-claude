@@ -1,0 +1,194 @@
+# ============================================================================
+#  PRIZMA SHADERS — Türkçe arayüz / Turkish UI
+# ============================================================================
+
+# --------------------------------- Ekranlar ---------------------------------
+screen.SCR_THEME=Tema ve Stil
+screen.SCR_LIGHTING=Aydınlatma
+screen.SCR_SHADOWS=Gölgeler
+screen.SCR_ATMOSPHERE=Atmosfer ve Gökyüzü
+screen.SCR_WATER=Su ve Yansımalar
+screen.SCR_POST=Post-Process
+screen.SCR_COLOR=Renk Ayarı
+screen.SCR_ADVANCED=Gelişmiş
+
+# ---------------------------------- Tema ------------------------------------
+option.THEME=Tema
+option.THEME.comment=Oyunun genel ruh hâli: renk + atmosfer + stil efektleri paketi.
+value.THEME.0=Dengeli
+value.THEME.1=Canlı
+value.THEME.2=Sinematik
+value.THEME.3=Fantastik
+value.THEME.4=Korku
+value.THEME.5=Altın Saat
+value.THEME.6=Kış / Soğuk
+value.THEME.7=Vaporwave
+value.THEME.8=Anime / Toon
+value.THEME.9=Apokaliptik
+value.THEME.10=Rüya / Pastel
+value.THEME.11=Gece Doğası
+option.THEME_STRENGTH=Tema Gücü
+option.THEME_STRENGTH.comment=Temanın etkisini yumuşatır (0.25 = hafif, 1.0 = tam).
+
+# ------------------------------- Aydınlatma ---------------------------------
+option.DIRECTIONAL_LIGHTMAP=Yönlü Lightmap
+option.DIRECTIONAL_LIGHTMAP.comment=Vanilla ışığını yüzey eğimine göre yönlendirir, daha hacimli görünür.
+option.HELD_LIGHT=Eldeki Işık
+option.HELD_LIGHT.comment=Elde tutulan meşale/lamba gibi nesnelerin çevreyi aydınlatması.
+option.EMISSIVE_LIGHT=Işık Yayan Bloklar
+option.EMISSIVE_LIGHT.comment=Lav, meşale, magma gibi blokların kendi kendine parlaması.
+option.COLORED_GI=Renkli GI (Yansıyan Işık)
+option.COLORED_GI.comment=Yüzeylerin rengini çevreye yansıtan ucuz küresel aydınlatma. Pahalıdır.
+option.SSAO=SSAO (Temas Gölgesi)
+option.SSAO.comment=Köşelerde ve temas noktalarında yumuşak karanlık. Derinlik katar.
+option.SSAO_SAMPLES=SSAO Kalitesi
+option.SSAO_SAMPLES.comment=Örnek sayısı. Yüksek = daha pürüzsüz ama daha yavaş.
+option.SSAO_STRENGTH=SSAO Gücü
+option.AMBIENT_BRIGHTNESS=Ortam Parlaklığı
+option.AMBIENT_BRIGHTNESS.comment=Gölgede kalan bölgelerin genel aydınlığı.
+option.BLOCKLIGHT_TINT=Blok Işığı Tonu
+option.BLOCKLIGHT_TINT.comment=Meşale vb. ışığın rengi.
+value.BLOCKLIGHT_TINT.0=Nötr
+value.BLOCKLIGHT_TINT.1=Sıcak
+value.BLOCKLIGHT_TINT.2=Soğuk
+option.MIN_LIGHT=Asgari Işık
+option.MIN_LIGHT.comment=Zifiri karanlıkta bile kalan en düşük aydınlık.
+
+# --------------------------------- Gölgeler ---------------------------------
+option.SHADOWS=Gölgeler
+option.SHADOWS.comment=Güneş ve ay gölgeleri. Kapatmak performansı çok artırır.
+option.SHADOW_FILTER=Yumuşak Gölge (PCF)
+option.SHADOW_FILTER.comment=Gölge kenarlarını yumuşatır. Kapalıyken sert pikselli gölge.
+option.SHADOW_SAMPLES=Gölge Kalitesi
+option.SHADOW_SAMPLES.comment=PCF örnek yarıçapı. Yüksek = daha pürüzsüz, daha yavaş.
+option.SHADOW_SOFTNESS=Gölge Yumuşaklığı
+option.COLORED_SHADOWS=Renkli Gölgeler
+option.COLORED_SHADOWS.comment=Renkli cam ve suyun altından geçen ışığın renklenmesi.
+option.shadowMapResolution=Gölge Çözünürlüğü
+option.shadowMapResolution.comment=Gölge haritası boyutu. Yüksek = keskin gölge, daha çok VRAM.
+option.shadowDistance=Gölge Mesafesi
+suffix.shadowDistance= blok
+option.sunPathRotation=Güneş Yörünge Açısı
+option.sunPathRotation.comment=Güneşin gökyüzündeki yolunu eğer; gölge yönünü değiştirir.
+
+# -------------------------------- Atmosfer ----------------------------------
+option.VOLUMETRIC_LIGHT=Volumetrik Işık
+option.VOLUMETRIC_LIGHT.comment=Havada görünen ışık huzmeleri (tanrı ışınları / god rays).
+option.VL_SAMPLES=Volumetrik Kalitesi
+option.VL_STRENGTH=Volumetrik Gücü
+option.FOG_QUALITY=Sis Kalitesi
+value.FOG_QUALITY.0=Kapalı
+value.FOG_QUALITY.1=Standart
+value.FOG_QUALITY.2=Yüksek (Yükseklik Sisi)
+option.FOG_DENSITY=Sis Yoğunluğu
+option.BORDER_FOG=Sınır Sisi
+option.BORDER_FOG.comment=Render mesafesinin ucundaki yükleme sınırını sisle gizler.
+option.VOLUMETRIC_CLOUDS=Volumetrik Bulutlar
+option.VOLUMETRIC_CLOUDS.comment=Hacimli, derinlikli bulutlar. Kapalıyken hızlı 2B bulut.
+option.CLOUD_COVERAGE=Bulut Yoğunluğu
+option.CLOUD_HEIGHT=Bulut Yüksekliği
+suffix.CLOUD_HEIGHT= blok
+option.STARS=Yıldızlar
+option.AURORA=Kutup Işıkları (Aurora)
+option.AURORA.comment=Açık gecelerde gökyüzünde dalgalanan renkli ışıklar.
+
+# ---------------------------------- Su --------------------------------------
+option.WATER_QUALITY=Su Kalitesi
+value.WATER_QUALITY.0=Basit
+value.WATER_QUALITY.1=Dalga
+value.WATER_QUALITY.2=Dalga + Yansıma
+value.WATER_QUALITY.3=Tam (Caustics + Parallax)
+option.WATER_WAVES=Su Dalgaları
+option.WATER_NORMAL_STRENGTH=Dalga Gücü
+option.WATER_FOG=Su Altı Sisi
+option.WATER_FOG_DENSITY=Su Sisi Yoğunluğu
+option.WATER_CAUSTICS=Su Işık Desenleri (Caustics)
+option.WATER_CAUSTICS.comment=Su tabanında dans eden ışık desenleri.
+option.WATER_PARALLAX=Su Parallax
+option.WATER_PARALLAX.comment=Su yüzeyine gerçek derinlik hissi (labPBR gerektirir).
+option.SSR=Ekran-Uzayı Yansıma (SSR)
+option.SSR.comment=Su, ıslak ve metalik yüzeylerde gerçek zamanlı yansıma.
+option.SSR_SAMPLES=Yansıma Kalitesi
+option.SKY_REFLECTION=Gökyüzü Yansıması
+option.SKY_REFLECTION.comment=Ekranda olmayan yerlerde gökyüzünü yansıtır.
+option.REFRACTION=Kırılma (Refraction)
+option.REFRACTION.comment=Su ve camın arkasındaki görüntüyü büker.
+option.RAIN_PUDDLES=Yağmur Birikintileri
+value.RAIN_PUDDLES.0=Kapalı
+value.RAIN_PUDDLES.1=Hafif
+value.RAIN_PUDDLES.2=Tam
+option.WETNESS=Islaklık
+option.WETNESS.comment=Yağmurda yüzeylerin ıslanıp koyulaşması.
+
+# ------------------------------ Post-Process --------------------------------
+option.BLOOM=Bloom (Parlama)
+option.BLOOM.comment=Parlak bölgelerin etrafına yayılan ışık halesi.
+option.BLOOM_STRENGTH=Bloom Gücü
+option.TAA=TAA (Kenar Yumuşatma)
+option.TAA.comment=Zamansal kenar yumuşatma. Titremeyi ve merdivenlenmeyi azaltır.
+option.SHARPEN=Keskinleştirme
+option.SHARPEN.comment=TAA'nın yumuşamasını dengeler, görüntüyü netleştirir.
+option.SHARPEN_STRENGTH=Keskinlik Gücü
+option.DOF=Alan Derinliği (DOF)
+option.DOF.comment=Odak dışındaki uzak/yakın nesneleri bulanıklaştırır.
+option.DOF_STRENGTH=DOF Gücü
+option.MOTION_BLUR=Hareket Bulanıklığı
+option.MOTION_BLUR_STRENGTH=Hareket Bulanıklığı Gücü
+
+# -------------------------------- Renk Ayarı --------------------------------
+option.TONEMAP=Tonemap
+option.TONEMAP.comment=HDR -> ekran dönüşüm eğrisi. Genel kontrast/parlaklık karakteri.
+value.TONEMAP.0=ACES (Sinematik)
+value.TONEMAP.1=Reinhard (Yumuşak)
+value.TONEMAP.2=Uncharted 2
+value.TONEMAP.3=AgX (Modern)
+option.EXPOSURE=Pozlama
+option.CONTRAST=Kontrast
+option.SATURATION=Doygunluk
+option.VIBRANCE=Canlılık (Vibrance)
+option.VIBRANCE.comment=Soluk renkleri akıllıca canlandırır, doygunları abartmaz.
+option.WHITE_BALANCE=Beyaz Dengesi
+suffix.WHITE_BALANCE=K
+option.WHITE_BALANCE.comment=Düşük = sıcak/turuncu, yüksek = soğuk/mavi.
+option.TINT_R=Kırmızı Tonu
+option.TINT_G=Yeşil Tonu
+option.TINT_B=Mavi Tonu
+option.VIGNETTE=Vinyet
+option.VIGNETTE.comment=Ekran köşelerini hafifçe karartır.
+
+# ------------------------------ Tema Efektleri ------------------------------
+option.TOON_SHADING_AUTO=Cel-Shading (Otomatik)
+option.TOON_SHADING_AUTO.comment=Anime temasında otomatik çizgi-film gölgelemesi.
+option.TOON_SHADING_FORCE=Cel-Shading (Her Tema)
+option.TOON_SHADING_FORCE.comment=Hangi tema olursa olsun cel-shading uygular.
+option.TOON_LEVELS=Cel-Shading Basamağı
+option.EDGE_OUTLINE_AUTO=Kenar Çizgisi (Otomatik)
+option.EDGE_OUTLINE_AUTO.comment=Anime/Apokaliptik temalarda nesne kenarlarına çizgi.
+option.EDGE_OUTLINE_FORCE=Kenar Çizgisi (Her Tema)
+option.EDGE_OUTLINE_THICKNESS=Kenar Kalınlığı
+option.LENS_FLARE=Lens Parlaması
+option.LENS_FLARE.comment=Güneşe bakınca lens halkaları/parlama.
+option.SUN_GLARE=Güneş Kamaşması
+option.CHROMATIC_ABERRATION=Kromatik Sapma
+option.CHROMATIC_ABERRATION.comment=Ekran kenarlarında lens renk kayması.
+option.CA_STRENGTH=Kromatik Sapma Gücü
+option.FILM_GRAIN=Film Greni
+option.FILM_GRAIN_STRENGTH=Film Greni Gücü
+option.RAINBOW=Gökkuşağı
+option.RAINBOW.comment=Yağmur sonrası güneş açınca beliren gökkuşağı.
+option.LIGHTNING_FLASH=Şimşek Aydınlatması
+option.LIGHTNING_FLASH.comment=Fırtınada şimşek çaktığında tüm sahnenin aydınlanması.
+option.PURKINJE=Gece Mavi Kayması (Purkinje)
+option.PURKINJE.comment=Karanlıkta gözün maviye kayması; gerçekçi gece görüşü.
+option.HEAT_HAZE=Isı Dalgalanması
+option.HEAT_HAZE.comment=Sıcak/çöl temalarında havanın titreşmesi.
+option.FROST_OVERLAY=Ekran Buzlanması
+option.FROST_OVERLAY.comment=Kış temasında ekran kenarlarında buz deseni.
+
+# --------------------------------- Gelişmiş ---------------------------------
+option.labPBR=labPBR Desteği
+option.labPBR.comment=labPBR uyumlu resource pack'lerin normal/specular haritalarını kullanır.
+option.RESOURCEPACK_NORMALS=Pack Normal Haritaları
+option.RESOURCEPACK_SPECULAR=Pack Specular Haritaları
+option.DITHERING=Dither (Bant Önleme)
+option.DITHERING.comment=Gökyüzü gibi geçişlerdeki renk bantlanmasını giderir.
